@@ -1,0 +1,116 @@
+/*Montserrat*/
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Monsterrat", sans-serif;
+}
+
+.logo_div img {
+    width: 50px;
+}
+
+a {
+    font-weight: 500px;
+    font-size: 18px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar {
+    background-color: lightsteelblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70px;
+}
+
+.search_icon img {
+    width: 30px;
+}
+
+.nav_list {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.nav_list a:hover {
+    color: darkcyan;
+}
+
+.sub_menu {
+    position: absolute;
+    display: none;
+}
+
+.hamburger_menu {
+    position: absolute;
+    display: none;
+}
+
+.nav_list_hamburger_menu {
+    display: none;
+}
+
+.nav_list_item:hover .sub_menu {
+    display: block;
+    list-style-type: none;
+}
+
+.sub_menu li:first-of-type {
+    margin-top: 23px;
+}
+
+.sub_menu li {
+    border-top: 1px solid black;
+    padding: 10px 0;
+}
+
+@media (max-width:1100px) {
+    .nav_list, .search_icon {
+        display: none;
+    }
+
+
+.hamburger_menu {
+    display: block;
+    right: 10px;
+    top: 10px;
+    width: 50px;
+}
+
+.logo_div {
+    width:100%;
+    margin-left: 70px;
+}
+
+.hamburger_menu img {
+    width: 50px;
+
+}
+
+.hamburger_menu:hover {
+    cursor: pointer;
+}
+
+.hamburger_menu:hover .nav_list_hamburger_menu{
+    display: block;
+    list-style-type: none;
+}
+
+.nav_list_hamburger_menu li {
+    border-top: 1px solid black;
+    color: black;
+    margin-top: 6px;
+    padding-top: 10px;
+}
+
+.nav_list_hamburger_menu li a:hover {
+    color: darkcyan;
+}
+}
